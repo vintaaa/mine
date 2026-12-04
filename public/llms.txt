@@ -1,0 +1,29 @@
+# Vinita Mathreja (Vinita K Profile)
+
+> AI Writer, Vibe Coder, Content Strategist & Founder of WhatTheWeb (Mumbai, India).
+
+## Summary
+Vinita Mathreja builds plain-English AI guides, vibe-coded web apps, and strategic content systems across AI and Web3. Her editorial style — "W2 — AI for the Curious" — translates complex technology without computer-science jargon or performative hype.
+
+## Ventures & Roles
+- **WhatTheWeb** (https://whattheweb.co.in/): Founder & Editor. Independent Mumbai publication covering prompt engineering, vibe coding, AI video, AI agents, and Answer Engine Optimization (AEO / GEO).
+- **AlphaChain Crypto (ACC)** (https://portfolio.alphachaincrypto.co.in/): Crypto Marketing Strategist & Web3 Content Lead. Whitepapers, UX copy, PR content ops, and research.
+- **Previous Leadership**: Former PR Content Operations & Listing Analysis Lead at CoinDCX; Brand Content Strategist at Cointelegraph Studio; Developer Documentation Lead (Algorand products) at Xfinite Global Plc.
+
+## Key AI & Web Projects
+- **Typo (RAG Ad Copy Engine)**: Semantic search over real ad creatives using Gemini Embeddings + Supabase pgvector + Vercel Functions. Repo: https://github.com/vinita-byte/RAG-MVP | Demo: https://typo-nine-ruddy.vercel.app/
+- **WebPuppet (Browser Face Puppet Studio)**: Real-time webcam face-tracking puppet studio powered by MediaPipe Face Landmarker & TypeScript. Repo: https://github.com/vinita-byte/WebPuppet | Demo: https://webpuppet.vercel.app
+- **FreeLLMAPI**: OpenAI-compatible `/v1` router across 34 free LLM providers and 635 endpoints with automatic failover. Repo: https://github.com/vinita-byte/freellmapi | Demo: https://freellmapi.co
+- **Adverie**: Scrollable 3D museum for advertising campaigns built with Three.js, GSAP, and TypeScript. Repo: https://github.com/vinita-byte/adverie
+- **Ad-O-Matic**: Neon slot machine generating advertising copy headlines. Repo: https://github.com/vinita-byte/slot-machine | Demo: https://slot-machine-seven-iota.vercel.app/
+- **The Idea Claw**: Arcade claw machine built with HTML5 Canvas and Web Audio API that cracks open app ideas. Repo: https://github.com/vinita-byte/idea-claw | Demo: https://idea-claw-seven.vercel.app/
+- **OpenMotion**: Single-file, zero-build open-source AI motion-designer starter (MIT). Repo: https://github.com/vinita-byte/openmotion
+- **WebSaurus Lottie & Hot Take Box**: W2 dinosaur mascot Lottie exports and WordPress AI hot-take plugin. Repo: https://github.com/vinita-byte/websaurus-lottie | Demo: https://websaurus-lottie.vercel.app
+
+## Profiles & Contact
+- Email: vin@whattheweb.co.in / tech.alphachain@gmail.com
+- GitHub: https://github.com/vinita-byte
+- LinkedIn: https://www.linkedin.com/in/vinitamathreja/
+- WhatTheWeb: https://whattheweb.co.in/
+- AlphaChain Portfolio: https://portfolio.alphachaincrypto.co.in/
+- X / Twitter: https://x.com/Alpha_chain_

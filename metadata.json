@@ -1,0 +1,6 @@
+{
+  "name": "Vinita K Profile",
+  "description": "Personal portfolio and interactive hub for Vinita Mathreja — AI writer, vibe coder, and founder of WhatTheWeb & AlphaChain Crypto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
